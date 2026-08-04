@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "جيزي بلس",
-    "slug": "djezzy-app",
+    "name": "Nactivi dz",
+    "slug": "nactividz",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "djezzy-app",
+    "scheme": "nactividz",
     "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
@@ -15,17 +15,17 @@
     },
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.djezzyplus.mobile"
+      "bundleIdentifier": "com.nactividz.app"
     },
     "android": {
-      "package": "com.djezzyplus.mobile",
+      "package": "com.nactividz.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#0A0A0A"
       }
     },
     "web": {
-      "favicon": "./assets/images/icon.png"
+      "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
       [
